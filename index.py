@@ -12,3 +12,5 @@ for i in range(0, n):
 for i in range(0, n):
     if numbers[i] % 2 == 0:
         print(numbers[i], end=" ")
+
+#END
